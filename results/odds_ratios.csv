@@ -1,0 +1,17 @@
+feature,OR,CI_low,CI_high
+Smokes occasionally (vs. non-smoker),0.605,0.315,1.043
+HDL cholesterol (+1 SD),0.665,0.571,0.769
+Smokes daily (vs. non-smoker),0.771,0.557,1.061
+Diastolic BP (+1 SD),0.817,0.734,0.924
+Income level (+1 SD),0.829,0.739,0.933
+Female (vs. male),0.844,0.672,1.064
+Sleep duration (+1 SD),0.886,0.779,0.989
+Education level (+1 SD),0.978,0.875,1.096
+Systolic BP (+1 SD),1.23,1.1,1.374
+BMI (+1 SD),1.531,1.363,1.724
+Hispanic (vs. White),1.653,1.237,2.283
+Reported sleep problems,1.766,1.372,2.203
+Black (vs. White),2.011,1.511,2.618
+Other/mixed (vs. White),2.158,1.554,3.128
+Age (+1 SD),2.755,2.409,3.178
+Family history of diabetes,3.988,3.214,5.201
